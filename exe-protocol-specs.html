@@ -208,8 +208,7 @@ redemption. On a low-fee chain, the 70% of protocol revenue that funds each app�
 dominates, for every app.</li>
 <li><strong>Optional app budgets:</strong> an app can fund a budget so
 XPR also discounts the app’s own fee. All funds in an app’s budget reach the app’s users, under the same rules.</li>
-<li><strong>Surplus:</strong> held for $XPT buybacks. (Buybacks are inactive until legally
-cleared.) An app’s top-up never becomes surplus: unused top-up funds stay in the app’s account for its users.</li>
+<li><strong>Surplus:</strong> returned to users first. Of any surplus the pool can’t release this month, 70% grows the reserve and the rest carries into next month’s fee redemption; anything still unreleased after that month becomes Exe Protocol’s revenue. An app’s top-up never becomes surplus: unused top-up funds stay in the app’s account for its users.</li>
 </ul>
 </section><section class="sec"><h2 id="agent-payments">Agent payments</h2>
 <p>x402 moves the money; Exe Protocol determines what it costs, by signal. Every
@@ -290,7 +289,7 @@ at most one batch interval.</li>
 <tbody>
 <tr class="odd">
 <td>Economic model</td>
-<td>Master Doc Revision 010.8, 24 Oct 2026; engine frozen at Revision 010.6, 19 Oct 2026</td>
+<td>Master Doc Revision 010.10, 5 Dec 2026; engine frozen at Revision 010.6, 19 Oct 2026 (the simulated figures come from the Revision 010.6 engine; a rerun on Revision 010.10 is to follow)</td>
 </tr>
 <tr class="even">
 <td>Automated tests</td>
@@ -303,7 +302,7 @@ at most one batch interval.</li>
 <tr class="even">
 <td>Review</td>
 <td>Independently reviewed by two AI reviewers; both approved Revision
-010.6. A further AI economics review approved Revision 010.8</td>
+010.6. A further AI economics review approved Revision 010.8, and an AI review approved the rule changes in Revision 010.10</td>
 </tr>
 <tr class="odd">
 <td>Stress</td>
@@ -381,7 +380,7 @@ will be undertaken before any real funds are used</td>
 <ul>
 <li>Custody wording, including any “non-custodial” claim for agent
 payments.</li>
-<li>$XPT buybacks: off until cleared; surplus held for them.</li>
+<li>The $XPT booster, where $XPT reserves back users’ fee redemption under policy: off until cleared.</li>
 <li>Paying for, or selling access to, order flow.</li>
 <li>No public claim on these points until advice is in.</li>
 </ul></section>

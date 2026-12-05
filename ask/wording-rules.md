@@ -35,5 +35,5 @@ Some rules are hard to express as a pattern (for example, "only claim what the s
 - Plain copy voice: lead with the plain answer, short sentences, no academic register.
 - No attacks on other projects or systems. x402 is "the pipe, not the rival".
 - Private background (for example the long-term currency vision) is never published.
-- Pending-legal points (custody wording for agent payments, $XPT buybacks, order flow): no public claim.
+- Pending-legal points (custody wording for agent payments, the $XPT booster, order flow): no public claim beyond "$XPT reserves back users' fee redemption under policy" and "(The booster is not active at launch.)". There are no $XPT buybacks (Master Doc Revision 010.10).
 - No unassigned "it" or "this" in quick succession: name the subject.
