@@ -515,6 +515,10 @@ h2{font-weight:600;font-size:clamp(38px,4.4vw,68px);letter-spacing:-.05em;line-h
 @media(max-width:900px){#app-owners{padding-left:16px;padding-right:16px}}
 @media(max-width:760px){#app-owners{padding-bottom:70px}}
 #app-owners .owners-card{grid-column:auto;min-height:0;margin-top:8px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px 40px;align-items:center}
+/* same approved glass definition as the other cards (copied from final-polish.css) */
+#app-owners .owners-card{position:relative;isolation:isolate;border:1px solid transparent!important;background:linear-gradient(180deg,rgba(34,59,82,.83),rgba(25,47,69,.66) 34%,rgba(16,37,57,.34) 76%,rgba(9,28,46,0) 100%) no-repeat border-box!important;box-shadow:none!important}
+#app-owners .owners-card::before{content:"";display:block!important;position:absolute;inset:auto 12px 0;width:auto;height:1px;aspect-ratio:auto;margin:0;padding:0;pointer-events:none;border:0;border-radius:0;background:linear-gradient(90deg,transparent,rgba(145,174,206,.07) 18%,rgba(145,174,206,.14) 50%,rgba(145,174,206,.07) 82%,transparent) no-repeat;opacity:1;filter:none;transform:none;animation:none!important;-webkit-mask:none;mask:none;box-shadow:none}
+#app-owners .owners-card::after{content:"";display:block;position:absolute;inset:0;width:auto;height:auto;aspect-ratio:auto;margin:0;padding:0;pointer-events:none;border:1px solid rgba(145,174,206,.42);border-bottom:0;border-radius:inherit;background:none;opacity:1;filter:none;transform:none;animation:none!important;-webkit-mask:linear-gradient(180deg,#000,rgba(0,0,0,.65) 34%,rgba(0,0,0,.32) 73%,transparent 96%);mask:linear-gradient(180deg,#000,rgba(0,0,0,.65) 34%,rgba(0,0,0,.32) 73%,transparent 96%);box-shadow:none}
 #app-owners .owners-card h3{grid-column:1/-1;margin:0}#app-owners .owners-card p{margin:0;max-width:62ch}
 #app-owners .owners-cta{display:flex}#app-owners .owners-cta a{margin:0}
 @media(max-width:860px){#app-owners .owners-card{grid-template-columns:1fr}}
