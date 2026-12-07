@@ -525,7 +525,33 @@ h2{font-weight:600;font-size:clamp(38px,4.4vw,68px);letter-spacing:-.05em;line-h
 /* alternate the grey bands: suite banded, app owners dark, platform banded, numbers dark */
 #platform::before{background-image:linear-gradient(180deg,#050a10,rgba(5,10,16,0) 14%,rgba(5,10,16,0) 84%,#050a10),radial-gradient(62% 90% at 86% 32%,rgba(47,72,104,.22),transparent 85%),linear-gradient(110deg,#0d1929,#101d2e 58%,#0a1523)!important;background-color:transparent!important;mask-image:none!important;-webkit-mask-image:none!important;transform:none!important}
 #numbers::before{background-image:radial-gradient(43% 72% at 79% 41%,rgba(29,48,73,.17),transparent 90%)!important;background-color:#050a10!important;mask-image:none!important;-webkit-mask-image:none!important;transform:none!important}
-</style><style>#contact::before{background-image:linear-gradient(180deg,#050a10,rgba(5,10,16,0) 14%,rgba(5,10,16,0) 84%,#050a10),radial-gradient(62% 90% at 86% 32%,rgba(47,72,104,.22),transparent 85%),linear-gradient(110deg,#0d1929,#101d2e 58%,#0a1523)!important;background-color:transparent!important}</style></head>
+</style><style>#contact::before{background-image:linear-gradient(180deg,#050a10,rgba(5,10,16,0) 14%,rgba(5,10,16,0) 84%,#050a10),radial-gradient(62% 90% at 86% 32%,rgba(47,72,104,.22),transparent 85%),linear-gradient(110deg,#0d1929,#101d2e 58%,#0a1523)!important;background-color:transparent!important}</style><style>#suite .xai-demolink{margin:14px 0 0;font-size:15px;line-height:1.5}#suite .xai-demolink a{color:#6ea8ff;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}#suite .xai-demolink a:hover{color:#fff}</style><style>
+.annbar{position:relative;z-index:4;padding:14px var(--gut) 6px;font-family:ExeInter,Inter,system-ui,sans-serif}
+.annbar-in{max-width:1124px;margin:0 auto;display:flex;align-items:stretch;border:1px solid rgba(160,190,245,.22);border-radius:18px;background:linear-gradient(180deg,rgba(34,59,82,.55),rgba(14,30,48,.4));overflow:hidden;position:relative}
+.annbar-in::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:linear-gradient(90deg,transparent,rgba(110,168,255,.7) 30%,rgba(106,182,255,.7) 70%,transparent)}
+.annbar-lab{flex:none;margin:0;padding:16px 22px;display:flex;flex-direction:column;justify-content:center;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#dbe6f5;border-right:1px solid rgba(160,190,245,.16);background:linear-gradient(135deg,rgba(22,119,255,.22),rgba(22,119,255,.04))}
+.annbar-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#4d8dff;box-shadow:0 0 0 3px rgba(77,141,255,.25);margin-right:8px;vertical-align:1px}
+.annbar-date{display:block;margin-top:5px;letter-spacing:.04em;text-transform:none;font-size:12.5px;color:rgba(238,242,252,.55)}
+.annbar-list{list-style:none;margin:0;padding:0;display:flex;flex:1;min-width:0}
+.annbar-list li{flex:1;min-width:0;border-right:1px solid rgba(160,190,245,.12)}
+.annbar-list li:last-child{border-right:0}
+.annbar-list a{display:flex;align-items:center;height:100%;padding:14px 18px;text-decoration:none;color:inherit;transition:background .2s}
+.annbar-list a:hover{background:rgba(110,168,255,.09)}
+.annbar-list a:focus-visible{outline:2px solid #6fa8ff;outline-offset:-3px}
+.ann-ico{flex:none;width:38px;height:38px;border-radius:11px;display:flex;align-items:center;justify-content:center;background:rgba(22,119,255,.14);border:1px solid rgba(22,119,255,.32);margin-right:14px}
+.ann-ico svg{width:20px;height:20px;fill:none;stroke:#6ea8ff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ann-txt{display:block;min-width:0;flex:1}
+.ann-tag{display:block;font-weight:600;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:#6ea8ff;margin-bottom:3px}
+.ann-ttl{display:block;font-size:15px;line-height:1.35;color:#f3f1f6}
+.ann-sub{display:block;font-size:12.5px;color:rgba(238,242,252,.5);margin-top:3px}
+.ann-arr{flex:none;margin-left:10px;color:#6ea8ff;font-size:18px;transition:transform .2s}
+.annbar-list a:hover .ann-arr{transform:translateX(3px)}
+@media(max-width:1000px){.annbar-in{flex-direction:column}.annbar-lab{flex-direction:row;align-items:center;justify-content:space-between;padding:12px 18px;border-right:0;border-bottom:1px solid rgba(160,190,245,.16)}.annbar-date{margin:0}.annbar-list{flex-direction:column}.annbar-list li{border-right:0;border-bottom:1px solid rgba(160,190,245,.12)}.annbar-list li:last-child{border-bottom:0}}
+@media(prefers-reduced-motion:reduce){.ann-arr,.annbar-list a{transition:none}}
+
+.annbar-more{display:none}
+@media(max-width:700px){.annbar-more{display:block;width:100%;padding:12px 18px;background:none;border:0;border-top:1px solid rgba(160,190,245,.12);color:#6ea8ff;font:600 13px ExeInter,Inter,system-ui,sans-serif;letter-spacing:.04em;text-align:left;cursor:pointer}.annbar-more:focus-visible{outline:2px solid #6fa8ff;outline-offset:-3px}.annbar-list li:nth-child(n+2){display:none}.annbar.open .annbar-list li:nth-child(n+2){display:block}.annbar.open .annbar-list li:last-child{border-bottom:0}}
+</style></head>
 <body class="exe-nav-header">
 
 <nav aria-label="Main navigation">
@@ -540,6 +566,17 @@ h2{font-weight:600;font-size:clamp(38px,4.4vw,68px);letter-spacing:-.05em;line-h
   <span class="cw"><button class="btn ghost" id="connectBtn" type="button" aria-describedby="cwNote">Connect Wallet</button><span class="cwnote" id="cwNote" role="status" hidden>Wallet connection arrives at launch.</span></span>
   <a class="btn solid nav-launch" href="simulator.html#swap">Launch Exeswap</a>
 </nav>
+<aside class="annbar" aria-label="Latest updates">
+  <div class="annbar-in">
+    <p class="annbar-lab"><span class="annbar-name"><span class="annbar-dot" aria-hidden="true"></span>Latest</span><span class="annbar-date">7 Dec 2026</span></p>
+    <ul class="annbar-list">
+      <li><a href="exe-ai-demo.html"><span class="ann-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 19V9m6 10V5m6 14v-7m4 7H3"/></svg></span><span class="ann-txt"><b class="ann-tag">Exe AI demo</b><span class="ann-ttl">How XPR can be determined from public wallet behavior</span><span class="ann-sub">Simulated results</span></span><span class="ann-arr" aria-hidden="true">→</span></a></li>
+      <li><a href="https://medium.com/@Exeswap/alignment-is-a-math-problem-not-a-moral-one-871fe04c0b82"><span class="ann-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h14v16H5z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></span><span class="ann-txt"><b class="ann-tag">Medium</b><span class="ann-ttl">Alignment is a math problem, not a moral one</span><span class="ann-sub">Read the latest</span></span><span class="ann-arr" aria-hidden="true">→</span></a></li>
+      <li><a href="exe-protocol-specs.html#evidence"><span class="ann-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.2 7.9-8 9-4.8-1.1-8-4.5-8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></span><span class="ann-txt"><b class="ann-tag">Stress tests</b><span class="ann-ttl">Nine simulated runs: the Sponsorship Pool never ran dry</span><span class="ann-sub">See the evidence</span></span><span class="ann-arr" aria-hidden="true">→</span></a></li>
+    </ul>
+    <button type="button" class="annbar-more" aria-expanded="false">More updates</button>
+  </div>
+</aside>
 <div class="ticker" role="region" aria-label="Market prices, illustrative">
   <div class="track" id="track"></div>
 </div>
@@ -615,6 +652,7 @@ h2{font-weight:600;font-size:clamp(38px,4.4vw,68px);letter-spacing:-.05em;line-h
       <p class="suite-tag">In development</p>
       <h3>Exe AI</h3>
       <p>Exe AI is being trained on our economic model, with one primary reward function: adding value for its users. It values what you add, keeps fee redemption fair and explains clearly how XPR works, what yours is, and why.</p>
+      <p class="xai-demolink"><a href="exe-ai-demo.html">See the Exe AI development demo (simulated)</a></p>
       <div class="suite-cta"><button type="button" class="xai-cardbtn" data-xai-open aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>Ask Exe AI</button></div>
     </article>
   </div>
@@ -710,7 +748,7 @@ h2{font-weight:600;font-size:clamp(38px,4.4vw,68px);letter-spacing:-.05em;line-h
 </script>
 <script src="assets/exeswap-home-hero.js"></script>
 <script src="assets/exe-ai.js" defer></script>
-</body>
+<script>(function(){var a=document.querySelector('.annbar'),b=a&&a.querySelector('.annbar-more');if(!b)return;b.addEventListener('click',function(){var o=a.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');b.textContent=o?'Fewer updates':'More updates'})})();</script></body>
 </html>
 
 
