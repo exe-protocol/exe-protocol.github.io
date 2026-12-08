@@ -822,7 +822,7 @@ also: how is exe ai different | what is exe ai for | what is special about exe a
 test: how does exe ai compare with other assistants | what makes your ai approach distinctive
 keywords: Exe AI, reward function, adding value, economic model
 source: Homepage: The Exe product suite | index.html#suite
-related: exe-ai-rule-authority, exe-ai-primary-goal, exe-ai-values-activity, exe-ai-generated-answers
+related: exe-ai-rule-authority, exe-ai-primary-goal, exe-ai-demo, exe-ai-values-activity, exe-ai-generated-answers
 checked: Claude, 13 Nov 2026, David's batch 2 copy, against the cited site pages
 approved: David, 13 Nov 2026
 
@@ -1013,7 +1013,7 @@ test: how will your ai explain what my wallet activity contributes | what connec
 keywords: Exe AI, valuation, verified activity, XPR
 source: Homepage: The Exe product suite | index.html#suite
 source: Exeswap specs: XPR | exeswap-specs.html#xpr
-related: exe-ai-purpose, what-is-xpr, how-xpr-changes
+related: exe-ai-purpose, what-is-xpr, how-xpr-changes, exe-ai-demo, exe-ai-demo-results
 checked: Claude, 13 Nov 2026, David's batch 2 copy, against the cited site pages
 approved: David, 13 Nov 2026
 
@@ -1173,7 +1173,7 @@ keywords: my XPR, wallet, simulator, example
 source: Important information: What this site is | important-information.html#what-this-site-is
 source: Important information: Every figure is simulated | important-information.html#every-figure-is-simulated
 source: Exeswap simulator: Your rate | simulator.html#rate
-related: what-is-xpr, what-can-i-try, exe-ai-generated-answers
+related: what-is-xpr, what-can-i-try, exe-ai-generated-answers, exe-ai-demo, exe-ai-demo-results
 checked: Claude, 13 Nov 2026, David's batch 2 copy, against the cited site pages
 approved: David, 13 Nov 2026
 
@@ -1609,7 +1609,7 @@ test: do the simulations show that people will actually change their behaviour |
 keywords: hypothesis, pilot, signal, valuable activity
 source: Exe Protocol specs: Mechanism | exe-protocol-specs.html#mechanism
 source: Exe Protocol specs: Roadmap and open items | exe-protocol-specs.html#roadmap-and-open-items
-related: roadmap-open-items, evidence-labels, stress-test-results
+related: exe-ai-demo-results, roadmap-open-items, evidence-labels, stress-test-results, exe-ai-demo
 checked: Claude, 13 Nov 2026, David's batch 2 copy, against the cited site pages
 approved: David, 13 Nov 2026
 
