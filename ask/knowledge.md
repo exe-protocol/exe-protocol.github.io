@@ -1121,6 +1121,47 @@ approved: David, 13 Nov 2026
 Not for now. Exe AI gives answers drawn from approved project sources and published material, with links supplied so you can reference further information. Exe AI is in development as a full LLM, and progress will be updated here.
 
 ---
+id: exe-ai-demo
+status: approved
+kind: answer
+topic: Exe AI
+q: Where can I see how Exe AI determines XPR?
+also: how does exe ai determine my xpr | can I see exe ai in action | is there a demo of exe ai | where can I see exe ai's test results | how does exe ai score wallets | what does the exe ai development demo show | how does exe ai determine xpr from wallet behavior | is there an exe ai demo I can try
+test: show me how exe ai works out an xpr | is there somewhere I can look at exe ai's results
+keywords: Exe AI, demo, development demo, simulated, history-only baseline, wallet behavior
+source: Exe AI development demo | exe-ai-demo.html
+related: exe-ai-demo-results, exe-ai-values-activity, personal-xpr-today, what-is-xpr
+checked: Claude, 7 Dec 2026, against the cited demo page
+approved: David, 7 Dec 2026
+
+The Exe AI development demo shows it in simulation. Exe AI is the layer that scores each wallet’s XPR, your Exe Protocol Rate, from its behavior. The demo tests whether Exe AI can determine XPR more accurately from public on-chain behavior than a history-only baseline, which determines XPR solely from the number of months of verified history. You can pick a simulated wallet and compare its XPR under each approach.
+
+[Open the Exe AI development demo](exe-ai-demo.html)
+
+Every figure in the demo is simulated, from simulated wallets, not live ones. (Training Exe AI on real wallet data is the next step; it has not been done yet.)
+
+---
+id: exe-ai-demo-results
+status: approved
+kind: answer
+topic: Exe AI
+q: What did the Exe AI development demo find?
+also: does exe ai work | what are exe ai's test results | can exe ai tell honest wallets from abusive ones | how well does exe ai cut abuse | what are the results of the exe ai demo | does exe ai catch wallets gaming the system | what did exe ai's simulated tests show
+test: did the exe ai tests work | how good is exe ai at spotting abuse
+keywords: Exe AI, results, simulated worlds, abuse, split farms, honest wallets, wash rule
+source: Exe AI development demo: Results by group | exe-ai-demo.html#results
+source: Exe AI development demo: Where public data cannot tell wallets apart | exe-ai-demo.html#twins
+related: exe-ai-demo, exe-ai-values-activity, signal-value-validation, stress-test-results
+checked: Claude, 7 Dec 2026, figures against the demo page and its results table
+approved: David, 7 Dec 2026
+
+In simulated worlds, Exe AI kept honest wallets’ fee redemption almost unchanged (93.6% under the history-only baseline, 93.4% with Exe AI) and cut several kinds of abuse sharply: for harmful wallets other than split farms, the share of fees redeemed fell from 94.7% to 11.0%.
+
+Two results go the other way. Split farms look identical to honest treasuries in public data, so Exe AI did not catch them: 93.4% of their fees were still redeemed. And honest wallets that recycle volume were cut by the current wash rule, which is an open design decision.
+
+All figures are simulated, not live wallets, and they show direction, not proof for real users. Details: [Results by group](exe-ai-demo.html#results).
+
+---
 id: personal-xpr-today
 status: approved
 kind: answer
