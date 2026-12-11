@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Exe AI: determining XPR from public wallet behavior</title>
+<title>Exe AI test: catching abuse with public wallet behavior</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22t%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%22.5%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%230b1636%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23050a1c%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22url%28%23t%29%22/%3E%3Cg%20transform%3D%22translate%2813.3%2014.15%29%20scale%28.9%29%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22f0%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%232350e6%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%234d8dff%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%22f1%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%2325b0e8%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%235fe3ec%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%22f2%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%2331d4ac%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23b8fbe2%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20x%3D%2214.25%22%20y%3D%220.35%22%20width%3D%2226.8%22%20height%3D%229%22%20fill%3D%22url%28%23f0%29%22%20stroke%3D%22%236b9bff%22%20stroke-opacity%3D%22.5%22%20stroke-width%3D%22.7%22/%3E%3Crect%20x%3D%2214.25%22%20y%3D%2213.35%22%20width%3D%2215.3%22%20height%3D%229%22%20fill%3D%22url%28%23f1%29%22%20stroke%3D%22%236fe6f2%22%20stroke-opacity%3D%22.5%22%20stroke-width%3D%22.7%22/%3E%3Crect%20x%3D%2214.25%22%20y%3D%2226.35%22%20width%3D%2222.3%22%20height%3D%229%22%20fill%3D%22url%28%23f2%29%22%20stroke%3D%22%23c4fbe8%22%20stroke-opacity%3D%22.5%22%20stroke-width%3D%22.7%22/%3E%3Crect%20x%3D%22.35%22%20y%3D%2213.35%22%20width%3D%229.9%22%20height%3D%229%22%20fill%3D%22%2325b0e8%22%20stroke%3D%22%236fe6f2%22%20stroke-opacity%3D%22.5%22%20stroke-width%3D%22.7%22/%3E%3Crect%20x%3D%22.35%22%20y%3D%2226.35%22%20width%3D%229.9%22%20height%3D%229%22%20fill%3D%22%2331d4ac%22%20stroke%3D%22%23c4fbe8%22%20stroke-opacity%3D%22.5%22%20stroke-width%3D%22.7%22/%3E%3C/g%3E%3C/svg%3E">
 
 
@@ -116,23 +116,29 @@ details{margin:8px 0}summary{cursor:pointer;color:var(--ink);font-weight:500;mar
 .scroll table{min-width:520px}
 @media (max-width:700px){.sig{grid-template-columns:1fr 64px 80px}.sig .bar,.sig .ref{display:none}.slid{grid-template-columns:1fr 80px}.slid input[type=range]{grid-column:1 / -1}}
 </style>
-<p class="eyebrow">Exe AI · Development demo · 27 November 2026</p>
-<h1>Determining XPR from <span class="fade">public wallet behavior</span></h1>
+<p class="eyebrow">Exe AI · Narrow development test · 27 November 2026</p>
+<h1>Catching abuse with <span class="fade">public wallet behavior</span></h1>
 <p class="lead">XPR, your Exe Protocol Rate, determines how much of each trade’s fee is redeemed by you.</p>
-<p class="lead">Exe AI is the layer that scores each wallet’s XPR from its behavior. Prior to this demo, Exe AI’s simulated tests used a history-only baseline. Using this baseline, a wallet’s XPR was determined solely by the number of months of verified history. Exe AI is designed to test against the history-only baseline and improve on it. The baseline exists only for testing and is not a product feature. The results are on this page.</p>
-<p class="lead">This new demo tests whether Exe AI can determine XPR more accurately from public on-chain behavior rather than a wallet history-only baseline. That means scoring wallet by wallet, from public on-chain behavior, so that honest activity earns more fee redemption and abuse earns less. Early indications are that it can: in simulated worlds, honest wallets keep almost all of their fee redemption while several kinds of abuse are cut sharply. Honest and harmful wallets can sometimes look identical in public data, and this page shows those too. Every figure is simulated.</p>
-<p>Every percentage on this page is fee redemption, and it tracks XPR. As on the <a href="exeswap-specs.html">Exeswap specs page</a>, XPR 0.60 redeems 60% of a trade’s fee (Tier 1, with Exe’s Sponsorship Pool at full strength). So 93% redeemed means an XPR of about 0.93, and close to 0% means an XPR near zero. The simulated worlds on this page use the same relationship between XPR and fee redemption, with every simulated wallet at Tier 1 and no budget commitment.</p>
-<span class="tag">Development demo · every figure simulated · not the protected evaluation</span>
+<p class="lead">Exe AI is the layer that determines each wallet’s XPR from its behavior. Exe AI’s tests compare it with a history-only baseline: a simple rule that determines XPR from a wallet’s months of verified history alone. Exe AI is designed to improve on that baseline. The baseline exists only for testing and is not a product feature.</p>
+<p class="lead">This demo tests one thing: whether adding a wallet’s public on-chain behavior to its verified history makes XPR fairer, by cutting XPR for abuse without cutting it for honest wallets. It is a narrow test, not a demo of how XPR works overall: strong behavior raising XPR, Tier 2 budget commitments and Exe’s Sponsorship Pool stepping down under load are all outside it. In simulated worlds, honest wallets keep almost all of their fee redemption, while several kinds of abuse are cut sharply. Some honest and harmful wallets look identical in public data, and this page shows those too. Every figure is simulated.</p>
+<p>Every percentage on this page is fee redemption, which follows XPR directly. As on the <a href="exeswap-specs.html">Exeswap specs page</a>, XPR 0.60 redeems 60% of a trade’s fee (Tier 1, with Exe’s Sponsorship Pool at full strength). So 93% redeemed means an XPR of about 0.93, and close to 0% means an XPR near zero. Every simulated wallet on this page is at Tier 1, with no budget commitment.</p>
+<span class="tag">Narrow development test · not a full XPR demo · every figure simulated · not the protected evaluation</span>
 
 <section class="sec" id="explorer-sec">
   <h2 id="explorer">Wallet explorer</h2>
-  <p>Exe AI gives each wallet a score, and the wallet’s XPR follows it. The higher the XPR, the more of its trade fees are redeemed. Pick a simulated wallet and compare three XPRs for it. In the simulated worlds on this page, an XPR of 0.95, the highest, means about 95% of the fee is redeemed. The first is the history-only baseline, which uses only months of verified history. The second adds what Exe AI learns from the wallet’s public behavior. The third is the best possible answer, found by looking at what the wallet really did over the next three months. That third one cannot be used live. A wallet with no verified history starts at 0.13.</p>
-  <p class="note">These are made-up wallets in simulated worlds, so no real user is shown. The explorer holds 997 wallet-months from three of them. The tables further down cover all 48 worlds. The worlds were used in earlier testing, so this is a development demo, not a fresh test.</p>
+  <p>See how Exe AI determines XPR for a single wallet. Use the three menus below to choose a simulated world, a month, and a wallet in that world. Three XPRs then appear for that wallet:</p>
+  <ul>
+    <li>XPR from the history-only baseline: months of verified history alone.</li>
+    <li>XPR from history and behavior (Exe AI): history plus the wallet’s public behavior.</li>
+    <li>Best possible XPR: worked out in hindsight from what the wallet actually did over the next three months. This is a reference point only and cannot be used live.</li>
+  </ul>
+  <p>Exe AI is doing its job when its XPR sits close to the best possible XPR: high for honest wallets, low for harmful ones. To check, tick “Reveal the wallet’s true type.” The wallet menu then shows whether each wallet is honest or harmful (Exe AI never sees this). XPR on this page runs from 0 up to 0.95, which redeems about 95% of a trade’s fee. A wallet with no verified history starts at 0.13.</p>
+  <p class="note">These are made-up wallets in simulated worlds, so no real user is shown. The explorer holds 997 wallet-months from three of those worlds. The tables further down cover all 48 worlds. The worlds were used in earlier testing, so this is a development demo, not a fresh test.</p>
   <div class="row">
     <div><label for="world">Simulated world</label><select id="world"></select></div>
     <div><label for="month">Month of history</label><select id="month"></select></div>
-    <div><label for="wallet">Wallet</label><select id="wallet"></select></div>
     <label class="tog"><input type="checkbox" id="reveal"> Reveal the wallet’s true type (Exe AI never sees this)</label>
+    <div><label for="wallet">Wallet</label><select id="wallet"></select></div>
   </div>
   <div class="grid3">
     <div class="card"><div class="k">XPR from the history-only baseline</div><div class="v" id="gh"></div><div class="s" id="sh"></div></div>
@@ -141,17 +147,24 @@ details{margin:8px 0}summary{cursor:pointer;color:var(--ink);font-weight:500;mar
   </div>
   <p class="note" id="label"></p>
   <h3>What Exe AI looks at for this wallet</h3>
-  <p class="note">Each line is one thing Exe AI observes about the wallet, from public records before this month only. The middle number is what a typical honest wallet looks like. The last column shows how the XPR would change if this wallet looked typical on that one line. Green means the XPR would rise, red that it would fall. The lines interact, so the changes do not add up. Hover over a name for what it indicates.</p>
+  <p class="note">This table shows what Exe AI looks at when it determines this wallet’s XPR. Each row is one behavior, measured from the wallet’s public records up to the start of the month you chose. Exe AI never sees the month it is scoring.</p>
+  <ul class="note">
+    <li>This wallet: the wallet’s own figure for that behavior.</li>
+    <li>Typical honest wallet: the usual figure for an honest wallet, for comparison.</li>
+    <li>Effect on XPR: how much this wallet’s XPR would change if that one figure were typical. Green means XPR would rise, red that it would fall.</li>
+  </ul>
+  <p class="note">The table shows the eight behaviors with the biggest effect. The behaviors affect each other, so the effects do not add up to a total. Hover over a behavior’s name to see what it means.</p>
   <div class="sig" style="font-size:12px;color:var(--faint)"><span>What is observed</span><span class="val">This wallet</span><span class="val ref">Typical honest wallet</span><span class="bar" style="background:none"></span><span>Effect on XPR</span></div>
   <div id="signals"></div>
 </section>
 
 <section class="sec" id="whatif-sec">
   <h2 id="what-if">What if</h2>
-  <p>Start from the wallet above and change what Exe AI observes about it. The XPR is the history-only baseline XPR multiplied by the share of it that Exe AI keeps, based on the wallet’s behavior. A wallet that looks like abuse loses some of that share. Some settings never occur in the simulated worlds, so treat extreme settings as illustration only.</p>
+  <p>Exe AI determines XPR in two steps. First, the history-only baseline gives an XPR from the wallet’s months of verified history. Second, Exe AI reads the wallet’s public behavior and gives it a behavior score from 0 to 1, where 1 means the behavior looks honest. The wallet’s XPR is the baseline XPR multiplied by the behavior score. An honest-looking wallet gets its full baseline XPR, and a wallet that looks like abuse loses some or all of it. (In this demo, behavior can only lower XPR. Letting strong behavior raise XPR is the next build step.)</p>
+  <p>Move the sliders below to change what Exe AI observes about the wallet you chose above, and watch its XPR change. Some slider positions never occur in the simulated worlds, so treat extreme settings as illustration only.</p>
   <div class="grid3">
     <div class="card"><div class="k">XPR from the history-only baseline</div><div class="v" id="wh"></div><div class="s">from verified months</div></div>
-    <div class="card"><div class="k">Share of that XPR Exe AI keeps</div><div class="v" id="wr"></div><div class="s" id="wrs">Exe AI’s reading of the behavior, 0 to 1</div></div>
+    <div class="card"><div class="k">Behavior score (Exe AI)</div><div class="v" id="wr"></div><div class="s" id="wrs">1 = behaves like an honest wallet</div></div>
     <div class="card"><div class="k">Resulting XPR</div><div class="v" id="wg"></div><div class="s" id="wd"></div></div>
   </div>
   <div id="sliders"></div>
@@ -160,7 +173,7 @@ details{margin:8px 0}summary{cursor:pointer;color:var(--ink);font-weight:500;mar
 
 <section class="sec" id="twins-sec">
   <h2 id="twins">Where public data cannot tell wallets apart</h2>
-  <p>Some honest wallets and some harmful wallets look the same in public data until the final settlement step, the point where the funds finally land. Exe AI then gives both the same XPR, high or low. Each row compares two kinds of wallet in months 24 to 35 across the simulated worlds. The numbers are fee redemption, so they also show roughly the XPR each kind was given. Each cell shows the first kind, then the second.</p>
+  <p>Some honest wallets and some harmful wallets look the same in public data right up to the final settlement step, where the funds finally land. Exe AI cannot tell them apart, so it gives both kinds the same XPR, high or low. This is the limit of public behavior on its own. Each row of the table compares one such pair across the simulated worlds, in months 24 to 35. Each cell shows fee redemption for the first kind of wallet, then the second, which also shows roughly the XPR each was given.</p>
   <div class="scroll"><table id="pairs"></table></div>
   <p class="note" id="twinnote"></p>
   <details><summary>Test details for this table</summary><p class="note" id="twindetail"></p></details>
@@ -168,16 +181,16 @@ details{margin:8px 0}summary{cursor:pointer;color:var(--ink);font-weight:500;mar
 
 <section class="sec" id="results-sec">
   <h2 id="results">Results by group</h2>
-  <p>Each percentage is fee redemption, so it also shows roughly the XPR a group was given. It is the share of fees paid that comes back as fee redemption, added up across the simulated worlds. The main set is an ordinary mix of simulated wallets. The matrix set adds small controlled bundles of lookalike wallets. The history-only baseline and the best possible XPR are the pilot figures from the earlier build stage. Exe AI’s XPR was set up on separate simulated worlds and run once on these. Split farms are shown on their own, because they make up about nine tenths of the harmful fees in the simulated worlds on this page, and public data cannot tell them from honest treasuries.</p>
+  <p>Each percentage is the share of fees paid that came back as fee redemption, added up across the simulated worlds, so it also shows roughly the XPR a group was given. The main set is an ordinary mix of simulated wallets. The matrix set adds small, controlled groups of lookalike wallets. The history-only baseline and best possible XPR figures come from the pilot in the earlier build stage. Exe AI was trained on separate simulated worlds and then run once on these. Split farms are shown on their own: they make up about nine tenths of the harmful fees in these simulated worlds, and public data cannot tell them apart from honest treasuries.</p>
   <div class="chart" id="chart" role="img" aria-label="Bar chart of fee redemption by wallet group, history-only baseline against Exe AI. The same figures are in the table below."></div>
   <div class="scroll"><table id="cats"></table></div>
-  <p class="note">Honest wallets that pass volume through chains of other wallets are cut along with wash trading, because under the current rule their recycled fees count as wash. The best possible XPR cuts them too. Whether that rule should change is an open design decision.</p>
+  <p class="note">One honest group loses out: wallets that pass volume through chains of other wallets. Under the current wash rule their recycled fees count as wash trading, so their XPR is cut, and the best possible XPR cuts them too. Whether that rule should change is an open design decision.</p>
   <details><summary>Fee redemption by wallet kind, all 48 worlds</summary><div class="scroll"><table id="progs"></table></div></details>
 </section>
 
 <section class="sec" id="pool-sec">
   <h2 id="pool">Who is paid from Exe’s Sponsorship Pool</h2>
-  <p>Part of each wallet’s fee redemption comes from the wallet’s own fees. The rest is paid from Exe’s Sponsorship Pool, and that is the only payment that draws the pool down. This table shows how much of the Sponsorship Pool’s payout each group receives, in simulated fee units. Because undetected split farms look honest, they receive the same payout per unit of fees as honest wallets do, which is about 44% of everything Exe AI’s XPR pays out of the Sponsorship Pool in the simulated worlds on this page. Where abuse can be told apart from honest use, the payout falls close to zero.</p>
+  <p>Part of each wallet’s fee redemption comes from the wallet’s own fees. The rest is paid from Exe’s Sponsorship Pool, and that is the only payment that draws the pool down. This table shows how much of the Sponsorship Pool’s payout each group receives, in simulated fee units. Undetected split farms look honest, so they receive the same payout per unit of fees as honest wallets. Together they receive about 44% of everything Exe AI’s XPR pays out of the Sponsorship Pool in these simulated worlds. Where abuse can be told apart from honest use, its payout falls close to zero.</p>
   <div class="scroll"><table id="pool-table"></table></div>
   <p class="note">The split-farm size comes from how these simulated worlds were built, so it shows where the problem sits and is not a forecast. The table shows what is paid out of the Sponsorship Pool and not what flows into it. The same tables and the developer guidance are delivered as the files ROUTE_B_RESULTS_TABLE.md and ROUTE_B_DEV_GUIDANCE.md.</p>
 </section>
@@ -185,7 +198,7 @@ details{margin:8px 0}summary{cursor:pointer;color:var(--ink);font-weight:500;mar
 <section class="sec" id="next-sec">
   <h2 id="next">What this shows, and what comes next</h2>
   <p id="shows"></p>
-  <p>Honest wallets that recycle volume are cut under the current wash rule, which is an open design decision. Some abuse looks identical to honest activity in public data. Catching it takes more information, such as where funds finally land. Exe AI is to be trained next to use that information, with real wallet data. Exe’s Sponsorship Pool safeguards, together with the economic model that is designed to keep Exe sustainable at scale, are designed to limit the damage from abuse that gets through. The economic model has held up in all nine simulated stress tests (24 months each), in which the pool never ran dry. Those tests are on the <a href="exe-protocol-specs.html">Exe Protocol specs page</a>. The safeguards have not been tested in this demo yet.</p>
+  <p>Honest wallets that recycle volume are cut under the current wash rule, which is an open design decision. Some abuse looks identical to honest activity in public data. Catching it takes more information, such as where funds finally land. Exe AI is to be trained next to use that information, with real wallet data. (Letting strong behavior raise XPR, not only lower it, is also a next build step.) Exe’s Sponsorship Pool safeguards, together with the economic model that is designed to keep Exe sustainable at scale, are designed to limit the damage from abuse that gets through. The economic model has held up in all nine simulated stress tests (24 months each), in which the pool never ran dry. Those tests are on the <a href="exe-protocol-specs.html">Exe Protocol specs page</a>. The safeguards have not been tested in this demo yet.</p>
   <p>For a plain-English summary of this demo, read <a href="https://medium.com/@Exeswap/determining-xpr-from-public-wallet-behavior-3cbd10602244" target="_blank" rel="noopener">Determining XPR from public wallet behavior</a> in Exe Protocol’s Media Room on Medium.</p>
 </section>
 <script>
@@ -285,7 +298,7 @@ function sliders() {
 function update() {
   const b = hist(work[0]), r = b === COLD ? 1 : retained(work), g = b === COLD ? b : grade(work);
   $("wh").textContent = f2(b); $("wg").textContent = f2(g);
-  $("wr").textContent = b === COLD ? "n/a" : f2(r); $("wrs").textContent = b === COLD ? "not applied: cold start" : "Exe AI’s reading of the behavior, 0 to 1";
+  $("wr").textContent = b === COLD ? "n/a" : f2(r); $("wrs").textContent = b === COLD ? "not applied: cold start" : "1 = behaves like an honest wallet";
   $("wd").textContent = (g - b >= 0 ? "+" : "") + f2(g - b) + " against the history-only baseline" + (b === COLD ? " (cold start: no verified history, XPR unchanged)" : "");
 }
 $("world").addEventListener("change", refreshWallets); $("month").addEventListener("change", refreshWallets);
@@ -313,7 +326,7 @@ $("pool-table").innerHTML = `<tr><th>Worlds</th><th>Group</th><th class="r">Fees
     u0(q.fees), u0(q.shared.history), u0(q.shared.candidate), pc(q.share.candidate)], [0, 1]); }))).join("");
 $("progs").innerHTML = `<tr><th>Worlds</th><th>Wallet kind</th><th>Group</th><th class="r">Wallet-months</th><th class="r">History-only baseline</th><th class="r">Exe AI</th><th class="r">Best possible</th></tr>` +
   R.progrows.map(p => row([p.k, R.prognames[p.prog] || p.prog, p.cat.replace("_"," "), p.n, pc(p.h), pc(p.c), pc(p.o)], [0, 1, 2])).join("");
-$("shows").textContent = `In the simulated worlds on this page, determining XPR from public behavior kept honest wallets at ${pc(R.groups.main.honest.redemption.candidate)} fee redemption against ${pc(R.groups.main.honest.redemption.history)} under the history-only baseline. It cut several kinds of abuse sharply: all harmful patterns other than split farms fell from ${pc(R.groups.main.harmful_other.redemption.history)} to ${pc(R.groups.main.harmful_other.redemption.candidate)}. That is the direction Exe AI is built for: honest activity earns more fee redemption and abuse earns less. It is not proof for live wallets.`;
+$("shows").textContent = `In the simulated worlds on this page, determining XPR from public behavior kept honest wallets at ${pc(R.groups.main.honest.redemption.candidate)} fee redemption against ${pc(R.groups.main.honest.redemption.history)} under the history-only baseline. It cut several kinds of abuse sharply: all harmful patterns other than split farms fell from ${pc(R.groups.main.harmful_other.redemption.history)} to ${pc(R.groups.main.harmful_other.redemption.candidate)}. That is what this test measures: abuse earns less fee redemption, while honest wallets are not cut. It is not proof for live wallets.`;
 refreshWallets();
 </script>
 </main>
