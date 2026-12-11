@@ -1131,14 +1131,14 @@ test: show me how exe ai works out an xpr | is there somewhere I can look at exe
 keywords: Exe AI, demo, development demo, simulated, history-only baseline, wallet behavior
 source: Exe AI development demo | exe-ai-demo.html
 related: exe-ai-demo-results, exe-ai-values-activity, personal-xpr-today, what-is-xpr
-checked: Claude, 7 Dec 2026, against the cited demo page
-approved: David, 7 Dec 2026
+checked: Claude, 11 Dec 2026, against the cited demo page
+approved: David, 11 Dec 2026
 
-The Exe AI development demo shows it in simulation. Exe AI is the layer that scores each wallet’s XPR, your Exe Protocol Rate, from its behavior. The demo tests whether Exe AI can determine XPR more accurately from public on-chain behavior than a history-only baseline, which determines XPR solely from the number of months of verified history. You can pick a simulated wallet and compare its XPR under each approach.
+The Exe AI development demo shows one part of it, in simulation. Exe AI is the layer that determines each wallet’s XPR, your Exe Protocol Rate, from its behavior. The demo is a narrow test: it checks whether adding a wallet’s public on-chain behavior to its verified history makes XPR fairer, by cutting XPR for abuse without cutting it for honest wallets. It compares Exe AI with a history-only baseline, which determines XPR from months of verified history alone. You can choose a simulated wallet and compare its XPR under the baseline, under Exe AI, and the best possible XPR worked out in hindsight.
 
 [Open the Exe AI development demo](exe-ai-demo.html)
 
-Every figure in the demo is simulated, from simulated wallets, not live ones. (Training Exe AI on real wallet data is the next step; it has not been done yet.)
+Every figure in the demo is simulated, from simulated wallets, not live ones. (In this demo, behavior can only lower XPR. Letting strong behavior raise XPR, and training Exe AI on real wallet data, are the next build steps; neither has been done yet.)
 
 ---
 id: exe-ai-demo-results
