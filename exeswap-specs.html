@@ -64,7 +64,7 @@ footer{position:relative;z-index:1;border-top:1px solid var(--line);padding:24px
 <body class="document-page">
 <nav><a class="logo" href="simulator.html"><i></i>Exeswap</a><a class="back" aria-label="Back to Exeswap" href="simulator.html"><span class="mobile-back-full">← Back to Exeswap</span><span class="mobile-back-short" aria-hidden="true">← Back</span></a></nav>
 <div class="wrap">
-  <aside class="toc"><p>On this page</p><a href="#what-it-is">How Exeswap works</a><a href="#fees">Fees</a><a href="#xpr">XPR</a><a href="#tiers">Tiers</a><a href="#funding">Funding</a><a href="#safeguards">Safeguards</a><a href="#settlement-and-custody">Settlement and custody</a><a href="#status">Status</a></aside>
+  <aside class="toc"><p>On this page</p><a href="#what-it-is">How Exeswap works</a><a href="#fees">Fees</a><a href="#real-data">Real-data cost check</a><a href="#xpr">XPR</a><a href="#tiers">Tiers</a><a href="#funding">Funding</a><a href="#safeguards">Safeguards</a><a href="#settlement-and-custody">Settlement and custody</a><a href="#status">Status</a></aside>
   <main>
     <p class="eyebrow">Exeswap · Specs · 11 November 2026</p>
     <h1>Exeswap <span class="fade">specs</span></h1>
@@ -136,6 +136,40 @@ of the trade. XPR redeems a share of that total: for example, at Tier 1, with Ex
 </tbody>
 </table></div>
 <p>The user’s own fees can redeem up to 70% of Exe Protocol’s fee they paid ($0.70 here); the pool covers the rest of what their XPR earns.</p>
+</section><section class="sec"><h2 id="real-data">Real-data cost check</h2>
+<p>Exeswap’s all-in cost was checked against live Solana quotes in three runs (8 and 11 December 2026), on four pairs at $100, $1,000 and $10,000. On trades up to $1,000, Exeswap had the lowest all-in cost against wallet swap tabs and trading bots, at every XPR, in every pair and run. Exe’s fee is redeemable by the user up to zero.</p>
+<p>Example: a $1,000 SOL-USDC trade, range across the three runs.</p>
+<div class="tw"><table>
+<colgroup>
+<col style="width: 60%" />
+<col style="width: 40%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Venue</th>
+<th>All-in cost</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Exeswap, XPR 0 (modeled)</td>
+<td>0.10% – 0.13%</td>
+</tr>
+<tr class="even">
+<td>Exeswap, full fee redemption (modeled)</td>
+<td>0.00% – 0.03%</td>
+</tr>
+<tr class="odd">
+<td>Wallet swap tab (0.85% fee)</td>
+<td>0.85% – 0.88%</td>
+</tr>
+<tr class="even">
+<td>Telegram trading bot (1% fee)</td>
+<td>1.00% – 1.03%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Exeswap figures are modeled, because Exeswap is not live. All venues are compared on the same route, with wallet and bot fees taken from their published fee pages. Against an aggregator’s no-fee manual mode, Exeswap breaks even only at an XPR close to 1.</p>
 </section><section class="sec"><h2 id="xpr">XPR</h2>
 <p>XPR, the Exe Protocol Rate, functions like a wallet’s personal exchange rate, earned through verified on-chain signal. It runs from 0.00 to 1.00, and up to 1.10 at Tiers 2 and 3.</p>
 <ul>
