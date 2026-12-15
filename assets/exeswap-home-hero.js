@@ -37,7 +37,7 @@ function swSplit(trade, gas, r, rate) { const exe = rate * trade, fee = gas + ex
     if (t >= 6550 && t < 7150) { c = ctr($m("xmTg")); o = win(t, 6550, 6700, 6950, 7150); sc = .75 + .25 * p(t, 6550, 6900) }
     else if (t >= 9750 && t < 11050) { c = ctr(th); o = win(t, 9750, 9950, 10850, 11050) }
     tap.style.opacity = o; if (c) { const rr = tap.offsetWidth / 2; tap.style.transform = `translate(${c.x - rr}px, ${c.y - rr}px) scale(${sc})` }
-    $m("xmS1").textContent = `${f.via}, of ${f.n} venues compared`; $m("xmS2").textContent = `Network fee + ${(100 * f.rate).toFixed(2)}% protocol fee`;
+    $m("xmS1").textContent = `${f.via}, of ${f.n} venues compared`; $m("xmS2").textContent = `Network fee + ${(100 * f.rate).toFixed(2)}% Exe fee`;
     $m("xmS3").textContent = `XPR ${f.x.toFixed(2)}: ${Math.round(100 * f.red)}% of the fee redeemed`;
     for (const li of steps) { const a = +li.dataset.a, b = +li.dataset.b; li.className = t < a ? "pending" : t < b ? "active" : "done";
       li.querySelector(".xm-st").style.transform = t >= a && t < b && !reduce ? `rotate(${(t * .5) % 360}deg)` : "" }
