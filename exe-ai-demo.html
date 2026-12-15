@@ -32,6 +32,7 @@ h1{margin:0 0 22px;font-weight:300;font-size:clamp(40px,6vw,64px);line-height:1.
 h1 .fade{color:transparent;background:linear-gradient(100deg,var(--ink) 0%,#7aa8ff 45%,#6ab6ff 100%);-webkit-background-clip:text;background-clip:text}
 .lead{font-size:17px;color:var(--dim);margin:0 0 12px}
 .tag{display:inline-block;margin:6px 0 40px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#ffc56b;border:1px solid rgba(255,197,107,.5);border-radius:999px;padding:4px 10px}
+@media(max-width:600px){.tag{border-radius:14px;padding:8px 14px;line-height:1.5}}
 .sec{border-top:1px solid var(--line);padding:34px 0 8px;scroll-margin-top:24px}
 h2{margin:0 0 14px;font-weight:500;font-size:26px;letter-spacing:-.01em}
 p{margin:0 0 14px;color:var(--dim)}
@@ -119,7 +120,7 @@ details{margin:8px 0}summary{cursor:pointer;color:var(--ink);font-weight:500;mar
 <p class="eyebrow">Exe AI · Narrow development test · 27 November 2026</p>
 <h1>Catching abuse with <span class="fade">public wallet behavior</span></h1>
 <p class="lead">XPR, a user’s Exe Protocol Rate, determines how much of each trade’s fee is redeemed by that user.</p>
-<p class="lead">Exe AI is the layer that scores each wallet’s XPR from its behavior. Prior to this demo, Exe AI’s simulated tests used a history-only baseline. Using this baseline, a wallet’s XPR was determined solely by the number of months of verified history. Exe AI is tested against the history-only baseline and designed to improve on it. The baseline exists only for testing and is not a product feature.</p>
+<p class="lead">Exe AI is the layer that scores each wallet’s XPR from its behavior. Prior to this demo, Exe AI’s simulated tests used a history-only baseline. Using this baseline, a wallet’s XPR was determined solely by the number of months of verified history. This demo tests Exe AI against the history-only baseline, which Exe AI is designed to improve on. The baseline exists only for testing and is not a product feature.</p>
 <p class="lead">This demo tests one thing: whether adding a wallet’s public on-chain behavior to its verified history makes XPR fairer, by decreasing XPR for abuse without decreasing it for honest wallets. It is a narrow test, not a demo of how XPR works overall: honest activity that increases XPR above the baseline, Tier 2 budget commitments and Exe’s Sponsorship Pool stepping down under load are all out of scope. In simulated worlds, honest wallets keep almost all of their fee redemption, while XPR for several kinds of abuse decreases sharply. Some honest and harmful wallets look identical in public data, and this page shows those too. Every figure is simulated.</p>
 <p>Every percentage on this page is XPR, shown as the share of a trade’s fee redeemed by the user. As on the <a href="exeswap-specs.html">Exeswap specs page</a>, XPR 0.60 redeems 60% of a trade’s fee (Tier 1, with Exe’s Sponsorship Pool at full strength). So 93% redeemed means an XPR of about 0.93, and close to 0% means an XPR near zero. Every simulated wallet on this page is at Tier 1, with no budget commitment.</p>
 <span class="tag">Narrow development test · not a full XPR demo · every figure simulated · not the protected evaluation</span>
