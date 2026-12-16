@@ -397,7 +397,7 @@ related: xpr-lowers-fees, what-fees-exeswap, tier-one, own-fees-and-pool
 checked: Claude, 10 Nov 2026, site-first: wording lifted from the cited site pages
 approved: David, 11 Nov 2026
 
-A $1,000 trade on a low-fee chain costs $1.01: a $1.00 protocol fee plus $0.01 gas. At Tier 1, with Exe’s Sponsorship Pool at full strength, XPR 0.60 gives a fee redemption of $0.61, all from the user's own fees. The user pays $0.40.
+A $1,000 trade on a low-fee chain costs about $1.00: a $1.00 protocol fee plus $0.001 gas. At Tier 1, with Exe’s Sponsorship Pool at full strength, XPR 0.60 gives a fee redemption of $0.60, all from the user's own fees. The user pays $0.40.
 
 Simulated.
 
@@ -497,7 +497,7 @@ approved: David, 11 Nov 2026
 
 If the Sponsorship Pool runs low, everyone’s share from the pool shrinks equally. The part paid from your own fees depends only on your XPR, never on pool strength.
 
-Under load, the pool steps down gradually. In all nine stress tests (simulated, 24 months each), the pool never ran dry.
+Under load, the pool steps down gradually. In all ten stress tests (simulated, 24 months each), the pool never ran dry.
 ---
 id: app-accounts
 status: approved
@@ -650,7 +650,7 @@ related: x402-relationship, sdk-availability, roadmap-open-items
 checked: Claude, 10 Nov 2026, site-first: wording lifted from the cited site pages
 approved: David, 11 Nov 2026
 
-No. Names such as x402, Coinbase, Cloudflare, Stripe, MetaMask, Jupiter and Hyperliquid are used for comparison only and imply no partnership or endorsement.
+No. Names such as x402, Coinbase, Cloudflare, Stripe, Jupiter, Phantom, MetaMask, Uniswap and 1inch are used for comparison only and imply no partnership or endorsement.
 
 ---
 id: evidence-labels
@@ -676,17 +676,17 @@ id: stress-test-results
 status: approved
 kind: answer
 topic: Evidence
-q: What did the nine stress tests show?
-also: did the pool run dry in testing | what were the stress test results | how long were the nine scenarios tested | did the money last in the tests | did any test run the pool dry | what happened in the nine test cases | did any of the stress scenarios leave the sponsorship fund empty? | What outcome did the model produce when tested against wallet farms and heavy users?
+q: What did the ten stress tests show?
+also: did the pool run dry in testing | what were the stress test results | how long were the ten scenarios tested | did the money last in the tests | did any test run the pool dry | what happened in the ten test cases | did any of the stress scenarios leave the sponsorship fund empty? | What outcome did the model produce when tested against wallet farms and heavy users?
 test: how did the model behave under pressure | did any of the simulated scenarios empty the pool
-keywords: stress tests, nine scenarios, 24 months, pool
+keywords: stress tests, ten scenarios, 24 months, pool
 source: Exe Protocol specs: Evidence | exe-protocol-specs.html#evidence
 source: Exeswap simulator: Stress test | simulator.html#stress
 related: pool-farming-defences, pool-under-load, is-exe-audited, evidence-labels
 checked: Claude, 10 Nov 2026, site-first: wording lifted from the cited site pages
 approved: David, 11 Nov 2026
 
-The pool never ran dry in 9 of 9 stress tests, 24 months each, including bots, whales and wallet farms. Simulated.
+The pool never ran dry in 10 of 10 stress tests, 24 months each, including bots, whales, wallet farms and a high-gas chain. Simulated.
 
 ---
 id: is-exe-audited
@@ -1068,7 +1068,7 @@ related: what-is-xpr, xpr-example, how-xpr-changes, maximum-fee-redemption
 checked: Claude, 13 Nov 2026, David's batch 2 copy, against the cited site pages
 approved: David, 13 Nov 2026
 
-XPR, your Exe Protocol Rate, functions like a personal exchange rate: the higher your XPR, the less you pay in fees. Your wallet earns XPR through verified on-chain activity. For example, on a simulated $1,000 trade with a full fee of $1.01, XPR 0.60 redeems 60% of the full fee, so you pay $0.40.
+XPR, your Exe Protocol Rate, functions like a personal exchange rate: the higher your XPR, the less you pay in fees. Your wallet earns XPR through verified on-chain activity. For example, on a simulated $1,000 trade with a full fee of about $1.00, XPR 0.60 redeems 60% of the full fee, so you pay $0.40.
 ---
 id: pool-farming-defences
 status: approved
@@ -1084,7 +1084,7 @@ related: flagged-wallet-treatment, what-is-sponsorship-pool, stress-test-results
 checked: Claude, 13 Nov 2026, David's batch 2 copy, against the cited site pages
 approved: David, 13 Nov 2026
 
-The system limits shared support for new and risky wallets, removes shared support from flagged wallets, and caps how much one wallet can draw from the pool. These controls restrict access to shared funds. Farm-defence scenarios were tested against the engine (simulated), and in all nine stress tests the pool never ran dry.
+The system limits shared support for new and risky wallets, removes shared support from flagged wallets, and caps how much one wallet can draw from the pool. These controls restrict access to shared funds. Farm-defence scenarios were tested against the engine (simulated), and in all ten stress tests the pool never ran dry.
 ---
 id: agents-use-exe
 status: approved
@@ -1134,7 +1134,7 @@ related: exe-ai-demo-results, exe-ai-values-activity, personal-xpr-today, what-i
 checked: Claude, 11 Dec 2026, against the cited demo page
 approved: David, 11 Dec 2026
 
-The Exe AI development demo shows one part of it, in simulation. Exe AI is the layer that determines each wallet’s XPR, your Exe Protocol Rate, from its behavior. The demo is a narrow test: it checks whether adding a wallet’s public on-chain behavior to its verified history makes XPR fairer, by cutting XPR for abuse without cutting it for honest wallets. It compares Exe AI with a history-only baseline, which determines XPR from months of verified history alone. You can choose a simulated wallet and compare its XPR under the baseline, under Exe AI, and the best possible XPR worked out in hindsight.
+The Exe AI development demo shows one part of it, in simulation. Exe AI is the layer that determines each wallet’s XPR, your Exe Protocol Rate, from its behavior. The demo is a narrow test: it checks whether adding a wallet’s public on-chain behavior to its verified history makes XPR fairer, by decreasing XPR for abuse without decreasing it for honest wallets. It compares Exe AI with a history-only baseline, which determines XPR from months of verified history alone. You can choose a simulated wallet and compare its XPR under the baseline, under Exe AI, and the best possible XPR worked out in hindsight.
 
 [Open the Exe AI development demo](exe-ai-demo.html)
 
@@ -1155,9 +1155,9 @@ related: exe-ai-demo, exe-ai-values-activity, signal-value-validation, stress-te
 checked: Claude, 7 Dec 2026, figures against the demo page and its results table
 approved: David, 7 Dec 2026
 
-In simulated worlds, Exe AI kept honest wallets’ fee redemption almost unchanged (93.6% under the history-only baseline, 93.4% with Exe AI) and cut several kinds of abuse sharply: for harmful wallets other than split farms, the share of fees redeemed fell from 94.7% to 11.0%.
+In simulated worlds, Exe AI kept honest wallets’ fee redemption almost unchanged (93.6% under the history-only baseline, 93.4% with Exe AI), while fee redemption for several kinds of abuse decreased sharply: for harmful wallets other than split farms, the share of fees redeemed fell from 94.7% to 11.0%.
 
-Two results go the other way. Split farms look identical to honest treasuries in public data, so Exe AI did not catch them: 93.4% of their fees were still redeemed. And honest wallets that recycle volume were cut by the current wash rule, which is an open design decision.
+Two results go the other way. Split farms look identical to honest treasuries in public data, so Exe AI did not catch them: 93.4% of their fees were still redeemed. And under the current wash rule, which is an open design decision, fee redemption decreased for honest wallets that recycle volume.
 
 All figures are simulated, not live wallets, and they show direction, not proof for real users. Details: [Results by group](exe-ai-demo.html#results).
 
@@ -1365,7 +1365,7 @@ related: app-how-it-works, xpr-example, app-redemption-funds
 checked: Claude, 13 Nov 2026, David's batch 2 copy, against the cited site pages
 approved: David, 13 Nov 2026
 
-As a lower cost on each transaction. Example (simulated, at Tier 1, with your app's pool at full strength): on a $1,000 trade on a low-fee chain, gas plus Exe Protocol's fee total $1.01. A user with XPR 0.60 pays $0.40. A user with XPR 1.00 pays $0.00.
+As a lower cost on each transaction. Example (simulated, at Tier 1, with your app's pool at full strength): on a $1,000 trade on a low-fee chain, gas plus Exe Protocol's fee total about $1.00. A user with XPR 0.60 pays $0.40. A user with XPR 1.00 pays $0.00.
 
 ---
 id: app-own-fee

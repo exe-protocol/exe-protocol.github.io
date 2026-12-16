@@ -85,7 +85,7 @@ simulator). Once approved, that quote is fixed.</li>
 </section><section class="sec"><h2 id="fees">Fees</h2>
 <p>Each trade costs the network’s gas plus Exe Protocol’s fee of 0.10%
 of the trade. XPR redeems a share of that total: for example, at Tier 1, with Exe’s Sponsorship Pool at full strength, XPR 0.60 redeems 60%.</p>
-<p>Worked example: a $1,000 trade on a low-fee chain ($0.01 gas), Tier
+<p>Worked example: a $1,000 trade on a low-fee chain (Solana, $0.001 network fee), Tier
 1, pool at full strength. Simulated.</p>
 <div class="tw"><table>
 <colgroup>
@@ -107,30 +107,30 @@ of the trade. XPR redeems a share of that total: for example, at Tier 1, with Ex
 <tbody>
 <tr class="odd">
 <td>0.00 (no XPR)</td>
-<td>$1.01</td>
+<td>$1.00</td>
 <td>$0.00</td>
 <td>$0.00</td>
-<td>$1.01</td>
+<td>$1.00</td>
 </tr>
 <tr class="even">
 <td>0.20</td>
-<td>$1.01</td>
+<td>$1.00</td>
 <td>$0.20</td>
 <td>$0.00</td>
-<td>$0.81</td>
+<td>$0.80</td>
 </tr>
 <tr class="odd">
 <td>0.60</td>
-<td>$1.01</td>
-<td>$0.61</td>
+<td>$1.00</td>
+<td>$0.60</td>
 <td>$0.00</td>
 <td>$0.40</td>
 </tr>
 <tr class="even">
 <td>1.00</td>
-<td>$1.01</td>
+<td>$1.00</td>
 <td>$0.70</td>
-<td>$0.31</td>
+<td>$0.30</td>
 <td>$0.00</td>
 </tr>
 </tbody>
@@ -283,11 +283,11 @@ redemption can cover gas as well as Exe Protocol’s fee.</li>
 <tbody>
 <tr class="odd">
 <td>Economic model</td>
-<td>Master Doc Revision 010.10, 5 Dec 2026; engine frozen at Revision 010.6, 19 Oct 2026 (the simulated figures come from the Revision 010.6 engine; a rerun on Revision 010.10 is to follow)</td>
+<td>Master Doc Revision 010.11, 12 Dec 2026; the simulated figures come from the engine rerun on Revision 010.11</td>
 </tr>
 <tr class="even">
 <td>Automated tests</td>
-<td>752 passing at the freeze; 77 of 77 deliberate code faults caught
+<td>786 passing at Revision 010.11; 91 of 91 deliberate code faults caught
 (mutation check)</td>
 </tr>
 <tr class="odd">
